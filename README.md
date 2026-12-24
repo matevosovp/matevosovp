@@ -25,7 +25,7 @@
 - [PyTorch: нейросетевая регрессия](projects/pytorch-regression/README.md): MLP, BatchNorm, Dropout, AdamW, early stopping.
 - [Временные ряды и эконометрика](projects/time-series/README.md): ARIMA/AutoARIMA, стационарность, коинтеграция, временные признаки.
 - [Uplift и клиентское поведение](projects/uplift/README.md): сравнение методов, Uplift@30 **0,0619**.
-- [Dota 2](https://github.com/matevosovp/Dota-2-winner-prediction): табличные и JSONL-данные, CatBoost/Optuna, ROC-AUC CV около **0,84**, командный проект.
+- [Прогнозирование исхода матча по игровым данным](https://github.com/matevosovp/match-outcome-prediction). В командном проекте на данных 39 675 матчей Dota 2 я разработал признаки командного преимущества и сравнил логистическую регрессию, случайный лес и CatBoost.
 - Kaggle Playground S5E5: **163 / 4316, топ-4%**, ансамбль CatBoost, XGBoost и LightGBM.
 
 ## Технологии
