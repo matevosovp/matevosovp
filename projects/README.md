@@ -1,14 +1,30 @@
-# Карта портфолио
+# Карта проектов
 
-| Направление | Проекты |
+## Репозитории с кодом
+
+| Направление | Проекты и результаты |
 |---|---|
-| Финтех | [Банковские рекомендации](https://github.com/matevosovp/practicum-sem4-praktika1), [uplift](uplift/README.md), [временные ряды](time-series/README.md) |
-| NLP / CV | [Токсичность](text-moderation/README.md), [CLIP](clip-counterfeit/README.md), [Document AI](document-ai/README.md) |
-| Deep Learning | [PyTorch](pytorch-regression/README.md), [CLIP](clip-counterfeit/README.md) |
-| MLOps | [Airflow](https://github.com/matevosovp/Airflow-project), [MLflow](https://github.com/matevosovp/Mlflow-project), [API](https://github.com/matevosovp/ML-model_deployment_in_a_cloud_infrastructure) |
+| Классификация | [Прогнозирование исхода матча по игровым данным](https://github.com/matevosovp/match-outcome-prediction) · [Проверка на пяти разбиениях](https://github.com/matevosovp/match-outcome-prediction/tree/main/results) |
+| Рекомендательные системы | [Интернет-магазин](https://github.com/matevosovp/ecommerce-recommender) · [Банковские продукты](https://github.com/matevosovp/bank-product-recommender) |
+| Аналитика и SQL | [Переходы от просмотра к покупке](https://github.com/matevosovp/ecommerce-recommender/blob/main/sql/purchase_funnel.sql) · [Результаты](https://github.com/matevosovp/ecommerce-recommender/blob/main/artifacts/reports/purchase_funnel.json) |
+| Оценка стоимости квартир | [Подготовка данных](https://github.com/matevosovp/Airflow-project) · [Эксперименты](https://github.com/matevosovp/Mlflow-project) · [Сервис](https://github.com/matevosovp/real-estate-price-api) · [Мониторинг](https://github.com/matevosovp/real-estate-price-api/blob/main/dashboard.jpg) |
 
-## Происхождение и оценка
+## Примеры кода в этом репозитории
 
-Основой служат собственные учебные и самостоятельные проекты Павла Матевосова. В сентябре 2026 года отдельные реализации выделены в запускаемые модули с помощью Codex. Роли участников проекта [«Прогнозирование исхода матча по игровым данным»](https://github.com/matevosovp/match-outcome-prediction) описаны в его репозитории.
+| Задача | Материалы |
+|---|---|
+| [Модерация комментариев](text-moderation/README.md) | [Код](../portfolio/text_moderation.py) · [Исходное исследование](text-moderation/research.ipynb) |
+| [Поиск похожих товаров](clip-counterfeit/README.md) | [Поиск по векторам и кодирование названий брендов](../portfolio/clip_search.py) |
+| [Температура звёзд](pytorch-regression/README.md) | [Модель на PyTorch](../portfolio/star_regression.py) · [Исходное исследование](pytorch-regression/research.ipynb) |
+| [Временные ряды](time-series/README.md) | [Сравнение ARIMA с двумя базовыми прогнозами](../portfolio/forecast.py) |
 
-Сохранённые результаты исходных экспериментов отделены от новой реализации. Новый код не наследует прежнюю метрику автоматически. Синтетические проверки подтверждают работоспособность вычислений и интерфейсов; оценка качества на реальных данных выполняется отдельно.
+## Описания без открытого кода
+
+- [Uplift-моделирование](uplift/README.md). Сравнение методов оценки дополнительного отклика на предложение.
+- Document AI. Распознавание договоров и поиск по тексту. Публично доступно только описание.
+
+## Об экспериментах
+
+Для портфолио Павел Матевосов с помощью Codex выделил часть своих проектов в отдельные модули. В описаниях указано, какие метрики получены в исходных исследованиях. Тесты на синтетических данных проверяют работу кода. Для повторной оценки качества нужны исходные данные.
+
+[Роли участников командного проекта](https://github.com/matevosovp/match-outcome-prediction#командный-вклад) · [Профиль](https://github.com/matevosovp)
